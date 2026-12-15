@@ -1403,11 +1403,6 @@
         esconderErroLogin();
         var codigo = $('login-codigo').value.trim();
         var nome = $('login-nome').value.trim();
-        if (!apiUrl()) {
-          mostrarErroLogin('Falta conectar o servidor da planilha. Abra “Conectar à planilha (servidor)” aqui embaixo e cole o endereço do servidor.');
-          $('detalhes-conexao').open = true;
-          return;
-        }
         if (!codigo) { mostrarErroLogin('Digite o código de acesso.'); return; }
         if (tipoAcesso === 'equipe' && !nome) { mostrarErroLogin('Digite o seu nome para entrar.'); return; }
         var btn = $('btn-entrar');
